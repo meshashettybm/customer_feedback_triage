@@ -1,0 +1,62 @@
+[
+  {
+    "feedback": "The app keeps crashing whenever I upload a file. Please fix this ASAP!",
+    "baseline": {
+      "category": "Question",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "Rule-based keyword matching"
+    },
+    "llm": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The user reports a critical functionality issue (app crashing during file upload) and requests urgent attention, indicating a high-priority bug that needs immediate escalation to the technical team."
+    }
+  },
+  {
+    "feedback": "It would be great if you could add dark mode.",
+    "baseline": {
+      "category": "Feature Request",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Rule-based keyword matching"
+    },
+    "llm": {
+      "category": "Feature Request",
+      "urgency": "Low",
+      "action": "Forward",
+      "reasoning": "The customer is requesting a new feature (dark mode). This is not urgent but should be forwarded to the product or development team for consideration."
+    }
+  },
+  {
+    "feedback": "Amazing customer service, really impressed!",
+    "baseline": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Rule-based keyword matching"
+    },
+    "llm": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The feedback is positive praise with no action required or issues to address."
+    }
+  },
+  {
+    "feedback": "How do I reset my password?",
+    "baseline": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Rule-based keyword matching"
+    },
+    "llm": {
+      "category": "Question",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is asking for information on how to reset their password, which is a common and time-sensitive issue that requires a prompt response."
+    }
+  }
+]
